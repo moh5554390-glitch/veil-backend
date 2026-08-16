@@ -1,0 +1,12 @@
+{
+  "name": "veil-backend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "standalone.js",
+  "scripts": {
+    "start": "node standalone.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
